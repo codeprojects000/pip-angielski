@@ -1,0 +1,14 @@
+{
+  "name": "Pip uczy angielskiego",
+  "short_name": "Pip",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#DDF1FF",
+  "theme_color": "#8FD3FF",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
